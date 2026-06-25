@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tiendamia - Buscar Productos</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="mb-4">
+
+<div class="d-flex flex-wrap align-items-center justify-content-between py-2">
+
+<a href="index.html" class="brand-logo">
+<i class="bi bi-shop"></i>Tiendamia
+</a>
+
+<div class="d-flex flex-wrap gap-2">
+
+<a href="index.html" class="nav-link-custom">
+<i class="bi bi-house-door"></i>
+Inicio
+</a>
+
+<a href="promociones.html" class="nav-link-custom">
+<i class="bi bi-tags"></i>
+Promociones
+</a>
+
+<a href="buscar.html" class="nav-link-custom active">
+<i class="bi bi-search"></i>
+Buscar
+</a>
+
+<a href="login.html" class="nav-link-custom">
+<i class="bi bi-box-arrow-in-right"></i>
+Login
+</a>
+
+<a href="registro.html" class="nav-link-custom">
+<i class="bi bi-person-plus"></i>
+Registro
+</a>
+
+<a href="carrito.html" class="nav-link-custom">
+<i class="bi bi-cart3"></i>
+Carrito
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+<div class="section-card">
+
+<div class="section-title">
+<i class="bi bi-search"></i>
+Buscar Productos
+</div>
+
+<div class="search-wrapper mb-4">
+
+<i class="bi bi-search"></i>
+
+<input
+type="text"
+class="form-control"
+placeholder="Ej: zapatillas, notebook, celular..."
+>
+
+</div>
+
+<div class="d-flex gap-2 flex-wrap mb-4">
+
+<button class="btn btn-primary-custom"
+onclick="buscarProducto()">
+Buscar
+</button>
+
+<button class="btn btn-outline-secondary-custom">
+Filtros
+</button>
+
+</div>
+
+<div id="resultadoBusqueda">
+
+<div class="alert alert-secondary rounded-4">
+
+<i class="bi bi-info-circle"></i>
+Los resultados aparecerán aquí.
+
+</div>
+
+</div>
+
+</div>
+
+<footer class="mt-5 text-center text-muted small border-top pt-3">
+
+<div class="footer-links">
+
+<a href="index.html">Inicio</a>
+<a href="promociones.html">Promociones</a>
+<a href="buscar.html">Buscar</a>
+<a href="carrito.html">Carrito</a>
+<a href="login.html">Login</a>
+<a href="registro.html">Registro</a>
+
+</div>
+
+<div class="mt-2">
+<i class="bi bi-shop"></i>
+Tiendamia 2026
+</div>
+
+</footer>
+
+</div>
+
+<script>
+
+function buscarProducto(){
+
+document.getElementById("resultadoBusqueda").innerHTML = `
+<div class="alert alert-success rounded-4">
+<i class="bi bi-check-circle"></i>
+Búsqueda realizada correctamente.
+</div>
+
+<div class="row g-3">
+
+<div class="col-md-4">
+<div class="card rounded-4">
+<div class="card-body">
+<h5>Zapatillas Nike</h5>
+<p class="text-muted">$89.999</p>
+<button class="btn btn-primary-custom">
+Agregar al carrito
+</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card rounded-4">
+<div class="card-body">
+<h5>Notebook Lenovo</h5>
+<p class="text-muted">$799.999</p>
+<button class="btn btn-primary-custom">
+Agregar al carrito
+</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card rounded-4">
+<div class="card-body">
+<h5>Auriculares Bluetooth</h5>
+<p class="text-muted">$59.999</p>
+<button class="btn btn-primary-custom">
+Agregar al carrito
+</button>
+</div>
+</div>
+</div>
+
+</div>
+`;
+
+}
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

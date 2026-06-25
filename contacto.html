@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tiendamia - Contacto</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="mb-4">
+
+<div class="d-flex flex-wrap align-items-center justify-content-between py-2">
+
+<a href="index.html" class="brand-logo">
+<i class="bi bi-shop"></i>Tiendamia
+</a>
+
+<div class="d-flex flex-wrap gap-2">
+
+<a href="index.html" class="nav-link-custom">Inicio</a>
+
+<a href="promociones.html" class="nav-link-custom">Promociones</a>
+
+<a href="buscar.html" class="nav-link-custom">Buscar</a>
+
+<a href="login.html" class="nav-link-custom">Login</a>
+
+<a href="registro.html" class="nav-link-custom">Registro</a>
+
+<a href="contacto.html" class="nav-link-custom active">
+<i class="bi bi-envelope"></i>
+Contacto
+</a>
+
+<a href="carrito.html" class="nav-link-custom">Carrito</a>
+
+</div>
+
+</div>
+
+</header>
+
+<div class="row justify-content-center">
+
+<div class="col-lg-8">
+
+<div class="section-card">
+
+<div class="section-title">
+<i class="bi bi-envelope-paper"></i>
+Formulario de Contacto
+</div>
+
+<p class="text-muted mb-4">
+¿Tenés alguna consulta? Completá el formulario y nos pondremos en contacto con vos.
+</p>
+
+<form id="contactoForm">
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+<label class="form-label">Nombre</label>
+<input
+type="text"
+class="form-control rounded-pill"
+placeholder="Tu nombre"
+required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label class="form-label">Apellido</label>
+<input
+type="text"
+class="form-control rounded-pill"
+placeholder="Tu apellido"
+required>
+</div>
+
+</div>
+
+<div class="mb-3">
+<label class="form-label">Correo Electrónico</label>
+<input
+type="email"
+class="form-control rounded-pill"
+placeholder="correo@ejemplo.com"
+required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Asunto</label>
+<input
+type="text"
+class="form-control rounded-pill"
+placeholder="Motivo de contacto"
+required>
+</div>
+
+<div class="mb-4">
+<label class="form-label">Mensaje</label>
+<textarea
+class="form-control"
+rows="5"
+placeholder="Escriba su mensaje..."
+required></textarea>
+</div>
+
+<div class="d-grid">
+
+<button
+type="submit"
+class="btn btn-primary-custom">
+
+<i class="bi bi-send me-2"></i>
+Enviar Mensaje
+
+</button>
+
+</div>
+
+</form>
+
+<div id="mensajeExito" class="mt-3"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer class="mt-5 text-center text-muted small border-top pt-3">
+
+<div class="footer-links">
+
+<a href="index.html">Inicio</a>
+<a href="promociones.html">Promociones</a>
+<a href="buscar.html">Buscar</a>
+<a href="carrito.html">Carrito</a>
+<a href="login.html">Login</a>
+<a href="registro.html">Registro</a>
+<a href="contacto.html">Contacto</a>
+
+</div>
+
+<div class="mt-2">
+<i class="bi bi-shop"></i>
+Tiendamia 2026
+</div>
+
+</footer>
+
+</div>
+
+<script>
+
+document
+.getElementById("contactoForm")
+.addEventListener("submit", function(e){
+
+e.preventDefault();
+
+document.getElementById("mensajeExito").innerHTML = `
+<div class="alert alert-success rounded-4">
+<i class="bi bi-check-circle-fill"></i>
+Mensaje enviado correctamente. Nos contactaremos contigo pronto.
+</div>
+`;
+
+this.reset();
+
+});
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
